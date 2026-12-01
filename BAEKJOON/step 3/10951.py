@@ -11,5 +11,9 @@
 
 import sys
 
-a, b = map(int, sys.stdin.readline().split())
-print(a+b)
+while True:
+    i = sys.stdin.readline()
+    if not i:
+        break
+    a, b = map(int, i.split())
+    print(a+b)
