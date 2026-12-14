@@ -8,3 +8,23 @@
 
 # 출력
 # 첫째 줄부터 N개의 줄에 행렬 A와 B를 더한 행렬을 출력한다. 행렬의 각 원소는 공백으로 구분한다.
+
+# 어떻게 접근할 것인가?
+# 우선 수열을 받을 공간이 필요하다.
+
+
+n, m = map(int, input().split())
+
+a = []
+
+for i in range(n):
+    b = list(map(int, input().split()))
+    a.append(b)
+
+for j in range(n):
+    c = list(map(int, input().split()))
+    for k, l in enumerate(c):
+        a[j][k] += l
+
+for o in a:
+    print(*o)
